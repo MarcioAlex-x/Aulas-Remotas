@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box-click{
+    margin: 40px 0px 16px 16px;
+    width: 40px;
+    height: 20px;
+    border: 1px solid black;
+    border-radius: 16px;
+    /* padding: 1px; */
+    position: relative;
+    cursor: pointer;
+}
+
+.clicker{
+    width: 14px;
+    height: 14px;
+    border: 1px solid black;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    background-color: black;
+    caret-color: transparent;
+}
+
+.box-click-dark{
+    border: 1px solid white;
+}
+
+.clicker-white{
+    border: 1px solid white;
+    left: 20px;
+    background-color: white;
+}
+
+.container-white{
+    color: antiquewhite;
+    background-color: black;
+}

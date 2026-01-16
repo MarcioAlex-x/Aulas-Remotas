@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Artist Explorer</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Explorador de Artistas no Spotify</h1>
+    <p>Busque artistas e explore dados reais direto da API do Spotify</p>
+  </header>
+
+  <main>
+    <section class="search-area">
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Digite o nome de um artista"
+        autocomplete="off"
+      />
+      <button id="searchButton">Buscar</button>
+    </section>
+
+    <section class="status-area">
+      <p id="statusMessage">Digite o nome de um artista para começar</p>
+    </section>
+
+    <section class="results-area" id="results">
+        
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Dados fornecidos pela API do Spotify • Projeto educacional em vanilla JavaScript
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
